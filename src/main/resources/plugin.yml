@@ -1,0 +1,17 @@
+name: FireMask
+version: 1.0.0
+main: com.rpg.firemask.FireMaskPlugin
+api-version: '1.21'
+description: Topeng Api RPG - efek kejut, tahan panas, dan dash 2x klik kanan.
+
+commands:
+  firemask:
+    description: Berikan Topeng Api RPG
+    usage: /firemask give [player]
+    permission: firemask.admin
+
+permissions:
+  firemask.admin:
+    description: Boleh memberi Topeng Api
+    default: op
+    
